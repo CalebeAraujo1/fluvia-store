@@ -70,7 +70,8 @@ nav {
   color: var(--cor-dois);
   min-width: 140px;
   text-align: center;
-}
+} 
+
 main {
   padding: 40px;
 }
@@ -282,9 +283,7 @@ button {
     box-sizing: border-box;
   }
 
-  .foto {
-    height: 180px;
-  }
+
 
   .cartao h3 {
     font-size: 16px;
@@ -298,4 +297,11 @@ button {
 
 .caixa {
   background: linear-gradient(180deg, #ffffff, #dddddd);
+}
+
+.foto {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
 }

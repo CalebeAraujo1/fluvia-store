@@ -1,9 +1,20 @@
 // 1. A lista de produtos
 const produtos = [
-  { nome: "Camisa listrada", preco: 67.00, publico: "feminino", categoria: "Blusas" },
-  { nome: "Calça Azul", preco: 99.00, publico: "feminino", categoria: "Calças" },
-  { nome: "blusa cinza", preco: 55.00, publico: "masculino", categoria: "Blusas" },
-  {nome: "Blusa azul", preco: 88.00, publico: "feminino", categoria: "Blusas"}
+  { nome: "Blusa canelada", preco: 79.90, publico: "feminino", categoria: "Blusas", foto: "imagens/blusa-canelada.jpg" },
+  { nome: "Gola Polo Preta", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolopreto.jpg" },
+  { nome: "Conjunto Alfaiataria Vermelho", preco: 179.90, publico: "feminino", categoria: "Conjuntos", foto: "imagens/conjunto-alfaiataria-marant.jpg" },
+  {nome: "Gola Polo Rosa", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolorosa.jpg" },
+  { nome: "Gola Polo Branca", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolobranca.jpg" },
+  { nome: "Gola Polo Preta ", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolopreto2.jpg" },
+  { nome: "Gola Polo Preta", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolopreto3.jpg" },
+  { nome: "Gola Polo Branca", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolobranca2.jpg" },
+  { nome: "Gola Polo Listrada", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/pololistrada.jpg" },
+
+  { nome: "Gola Polo Listrada", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/pololistrada2.jpg" },
+  { nome: "Blusa Preta", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/blusapreta.jpg" },
+  { nome: "Conjunto", preco: 169.90, publico: "feminino", categoria: "Conjuntos", foto: "imagens/conjunto.jpg" },
+  { nome: "Blusa Listrada", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/blusalistrada.jpg" },
+  { nome: "Gola Polo Vermelha", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/golapolovermelha.jpg" },
 ];
 
 // 2. As categorias de cada público
@@ -54,7 +65,7 @@ function mostrarProdutos() {
     if (produto.publico === publicoAtual && produto.categoria === categoriaAtual) {
       area.innerHTML += `
         <article class="cartao">
-          <div class="foto"></div>
+         <img class="foto" src="${produto.foto}" alt="${produto.nome}">
           <h3>${produto.nome}</h3>
           <p class="preco">R$ ${precoFormatado}</p>
           <a class="botao-whats" href="https://wa.me/5588999966121?text=${mensagem}" target="_blank">Chamar no WhatsApp</a>
