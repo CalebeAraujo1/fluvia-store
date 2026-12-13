@@ -30,7 +30,7 @@ const produtos = [
   { nome: "Vestido Vermelho", preco: 239.90, publico: "feminino", categoria: "Vestidos", foto: "imagens/vestido_vermelho2.jpg" },
   { nome: "Vestido Detalhe Bordado", preco: 249.90, publico: "feminino", categoria: "Vestidos", foto: "imagens/vestido_rosa3.jpg" },
   { nome: "Vestido Rosa", preco: 239.90, publico: "feminino", categoria: "Vestidos", foto: "imagens/vestido_rosa2.jpg" },
-  { nome: "Blusa Preta", preco: 69.90, publico: "feminino", categoria: "Blusas", foto: "imagens/blusa_preta6.jpg" }
+  { nome: "Conjunto loh", preco: 249.90, publico: "feminino", categoria: "Conjuntos", foto: "imagens/conjunto_loh.jpg" }
 ];
 
 // 2. As categorias de cada público
